@@ -2,9 +2,9 @@
   <img src="https://raw.githubusercontent.com/MasterAditya/MasterAditya/main/assets/hero-light.svg" alt="Aditya Sharma — AI systems, backend engineering, and applied ML" width="100%" />
 
   <p>
-    <a href="https://linkedin.com/in/ursadityasharma"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:aditya.828777@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://drive.google.com/file/d/1axGSIGVbCZbtj78pQUXUtli7nii8caux/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-334155?style=flat&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+    <a href="https://linkedin.com/in/ursadityasharma"><img src="https://img.shields.io/badge/LinkedIn-Connect-292524?style=flat&labelColor=292524&color=D97706" alt="Connect on LinkedIn" /></a>
+    <a href="mailto:aditya.828777@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-292524?style=flat&labelColor=292524&color=D97706" alt="Send an email" /></a>
+    <a href="https://drive.google.com/file/d/1axGSIGVbCZbtj78pQUXUtli7nii8caux/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-292524?style=flat&labelColor=292524&color=D97706" alt="View resume" /></a>
   </p>
 </div>
 
@@ -18,16 +18,16 @@ I’m Aditya Sharma, a Computer Science student building reliable backend system
 
 | Project | The idea | Built with |
 | --- | --- | --- |
-| [Flokka](https://github.com/MasterAditya/flokka) | An asynchronous document-ingestion pipeline for RAG, with queued jobs, retries, and vector indexing. | FastAPI · Celery · Redis · ChromaDB |
-| [InsightLens](https://github.com/MasterAditya/insightlens-backend) | Turns uploaded documents into entities and relationships in a searchable knowledge graph. | FastAPI · spaCy · Neo4j |
-| [SmartCart AI](https://github.com/MasterAditya/smart-cart-ai) | Compares recommendation approaches on synthetic interaction data and serves personalized results. | Python · scikit-learn · FastAPI |
-| [WeatherAI](https://github.com/MasterAditya/weather-ai) | Combines weather tools, conversational AI, historical analytics, and explicitly experimental forecasts. | Python · Gemini · TensorFlow |
-| [Rural Logistics Intelligence](https://github.com/MasterAditya/rlis-punjab) | Extracts incidents from Hinglish driver reports and maps them as explainable geospatial intelligence. | FastAPI · NLP · PostgreSQL · PostGIS |
+| **Flokka**<br /><a href="https://github.com/MasterAditya/flokka"><img src="https://img.shields.io/badge/OPEN-REPO-292524?style=flat&labelColor=292524&color=D97706" alt="Open Flokka repository" /></a> | An asynchronous document-ingestion pipeline for RAG, with queued jobs, retries, and vector indexing. | FastAPI · Celery · Redis · ChromaDB |
+| **InsightLens**<br /><a href="https://github.com/MasterAditya/insightlens-backend"><img src="https://img.shields.io/badge/OPEN-REPO-292524?style=flat&labelColor=292524&color=D97706" alt="Open InsightLens repository" /></a> | Turns uploaded documents into entities and relationships in a searchable knowledge graph. | FastAPI · spaCy · Neo4j |
+| **SmartCart AI**<br /><a href="https://github.com/MasterAditya/smart-cart-ai"><img src="https://img.shields.io/badge/OPEN-REPO-292524?style=flat&labelColor=292524&color=D97706" alt="Open SmartCart AI repository" /></a> | Compares recommendation approaches on synthetic interaction data and serves personalized results. | Python · scikit-learn · FastAPI |
+| **WeatherAI**<br /><a href="https://github.com/MasterAditya/weather-ai"><img src="https://img.shields.io/badge/OPEN-REPO-292524?style=flat&labelColor=292524&color=D97706" alt="Open WeatherAI repository" /></a> | Combines weather tools, conversational AI, historical analytics, and explicitly experimental forecasts. | Python · Gemini · TensorFlow |
+| **Rural Logistics Intelligence**<br /><a href="https://github.com/MasterAditya/rlis-punjab"><img src="https://img.shields.io/badge/OPEN-REPO-292524?style=flat&labelColor=292524&color=D97706" alt="Open Rural Logistics Intelligence repository" /></a> | Extracts incidents from Hinglish driver reports and maps them as explainable geospatial intelligence. | FastAPI · NLP · PostgreSQL · PostGIS |
 
 <p align="center">
-  <a href="https://smart-cart-ai-brown.vercel.app">Try SmartCart</a>
+  <a href="https://smart-cart-ai-brown.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN-292524?style=flat&labelColor=292524&color=D97706" alt="Open SmartCart live demo" /></a>
   &nbsp;·&nbsp;
-  <a href="https://smart-cart-ai-o3sl.onrender.com/docs">Explore its API</a>
+  <a href="https://smart-cart-ai-o3sl.onrender.com/docs"><img src="https://img.shields.io/badge/API_DOCS-OPEN-292524?style=flat&labelColor=292524&color=D97706" alt="Open SmartCart API documentation" /></a>
 </p>
 
 ## Tools I reach for
@@ -44,8 +44,7 @@ I’m Aditya Sharma, a Computer Science student building reliable backend system
 - Choose data structures and system boundaries that stay understandable.
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=MasterAditya&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MasterAditya&layout=compact&hide_border=true&theme=transparent" alt="Most-used languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=MasterAditya&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&bg_color=FFFEFC&title_color=292524&text_color=57534E&icon_color=D97706&ring_color=D97706" alt="GitHub stats" />
 
   <p><sub>Thanks for stopping by — feel free to explore a project or say hello.</sub></p>
 </div>
