@@ -30,21 +30,25 @@ I’m Aditya Sharma, a Computer Science student building reliable backend system
   <a href="https://smart-cart-ai-o3sl.onrender.com/docs"><img src="https://img.shields.io/badge/API_DOCS-OPEN-292524?style=flat&labelColor=292524&color=D97706" alt="Open SmartCart API documentation" /></a>
 </p>
 
-## Tools I reach for
+## Toolbelt
 
-**Backend** &nbsp; Python · FastAPI · REST · asyncio · Celery  
-**AI / ML** &nbsp; scikit-learn · NLP · embeddings · Gemini · TensorFlow  
-**Data** &nbsp; PostgreSQL · PostGIS · Redis · Neo4j · ChromaDB  
-**Build & ship** &nbsp; Docker · Linux · Git
+| Backend & APIs | AI & ML |
+| --- | --- |
+| `Python` · `FastAPI` · `REST` · `asyncio` · `Celery` | `scikit-learn` · `NLP` · `embeddings` · `Gemini` · `TensorFlow` |
+
+| Data | Build & ship |
+| --- | --- |
+| `PostgreSQL` · `PostGIS` · `Redis` · `Neo4j` · `ChromaDB` | `Docker` · `Linux` · `Git` |
 
 ## A little about how I work
 
-- Keep APIs responsive and long-running work asynchronous.
-- Make AI behavior inspectable, and compare models against a baseline.
-- Choose data structures and system boundaries that stay understandable.
+| **Async by design** | **Evidence-led AI** | **Clear systems** |
+| --- | --- | --- |
+| Keep APIs responsive and long-running work asynchronous. | Make AI behavior inspectable and compare models against a baseline. | Choose data structures and system boundaries that stay understandable. |
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=MasterAditya&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&bg_color=FFFEFC&title_color=292524&text_color=57534E&icon_color=D97706&ring_color=D97706" alt="GitHub stats" />
-
+  <p>
+    <a href="https://github.com/MasterAditya?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-ALL_PROJECTS-292524?style=flat&labelColor=292524&color=D97706" alt="Explore all projects" /></a>
+  </p>
   <p><sub>Thanks for stopping by — feel free to explore a project or say hello.</sub></p>
 </div>
