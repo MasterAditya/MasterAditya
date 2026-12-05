@@ -1,124 +1,51 @@
-```{=html}
+<div align="center">
+  <img src="https://raw.githubusercontent.com/MasterAditya/MasterAditya/main/assets/hero-light.svg" alt="Aditya Sharma — AI systems, backend engineering, and applied ML" width="100%" />
+
+  <p>
+    <a href="https://linkedin.com/in/ursadityasharma"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:aditya.828777@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://drive.google.com/file/d/1axGSIGVbCZbtj78pQUXUtli7nii8caux/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-334155?style=flat&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+  </p>
+</div>
+
+## Backend engineering, with AI that ships
+
+I’m Aditya Sharma, a Computer Science student building reliable backend systems and practical AI applications. I’m especially interested in the engineering between an idea and a useful product: responsive APIs, asynchronous pipelines, thoughtful data design, and AI features you can evaluate.
+
+**What I build:** document and retrieval workflows · NLP-backed products · recommendation systems · data-rich applications
+
+## Selected work
+
+| Project | The idea | Built with |
+| --- | --- | --- |
+| [Flokka](https://github.com/MasterAditya/flokka) | An asynchronous document-ingestion pipeline for RAG, with queued jobs, retries, and vector indexing. | FastAPI · Celery · Redis · ChromaDB |
+| [InsightLens](https://github.com/MasterAditya/insightlens-backend) | Turns uploaded documents into entities and relationships in a searchable knowledge graph. | FastAPI · spaCy · Neo4j |
+| [SmartCart AI](https://github.com/MasterAditya/smart-cart-ai) | Compares recommendation approaches on synthetic interaction data and serves personalized results. | Python · scikit-learn · FastAPI |
+| [WeatherAI](https://github.com/MasterAditya/weather-ai) | Combines weather tools, conversational AI, historical analytics, and explicitly experimental forecasts. | Python · Gemini · TensorFlow |
+| [Rural Logistics Intelligence](https://github.com/MasterAditya/rlis-punjab) | Extracts incidents from Hinglish driver reports and maps them as explainable geospatial intelligence. | FastAPI · NLP · PostgreSQL · PostGIS |
+
 <p align="center">
-```
-`<img src="https://raw.githubusercontent.com/MasterAditya/MasterAditya/main/assets/hero-light.svg" alt="Aditya Sharma — Backend & AI Systems Developer" width="100%" />`{=html}
-```{=html}
+  <a href="https://smart-cart-ai-brown.vercel.app">Try SmartCart</a>
+  &nbsp;·&nbsp;
+  <a href="https://smart-cart-ai-o3sl.onrender.com/docs">Explore its API</a>
 </p>
-```
-```{=html}
-<p align="center">
-```
-`<a href="https://github.com/MasterAditya">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-MasterAditya-18181B?style=flat&logo=github&logoColor=white" alt="GitHub" />`{=html}
-`</a>`{=html}
-`<a href="https://linkedin.com/in/ursadityasharma">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />`{=html}
-`</a>`{=html} `<a href="mailto:aditya.828777@gmail.com">`{=html}
-`<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />`{=html}
-`</a>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<h3 align="center">
-```
-Backend & AI Systems Developer
-```{=html}
-</h3>
-```
-```{=html}
-<p align="center">
-```
-Building backend services and applied AI applications, with an interest
-in reliable systems, useful automation, and thoughtful product
-development.
-```{=html}
-</p>
-```
 
-------------------------------------------------------------------------
+## Tools I reach for
 
-## About
+**Backend** &nbsp; Python · FastAPI · REST · asyncio · Celery  
+**AI / ML** &nbsp; scikit-learn · NLP · embeddings · Gemini · TensorFlow  
+**Data** &nbsp; PostgreSQL · PostGIS · Redis · Neo4j · ChromaDB  
+**Build & ship** &nbsp; Docker · Linux · Git
 
-I'm Aditya Sharma, a Computer Science student focused on **backend
-engineering** and **applied AI**.
+## A little about how I work
 
-I enjoy turning practical problems into working software --- from
-designing APIs and data models to integrating machine-learning
-components and building clear user-facing workflows.
+- Keep APIs responsive and long-running work asynchronous.
+- Make AI behavior inspectable, and compare models against a baseline.
+- Choose data structures and system boundaries that stay understandable.
 
-## Selected Projects
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=MasterAditya&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MasterAditya&layout=compact&hide_border=true&theme=transparent" alt="Most-used languages" />
 
-  ---------------------------------------------------------------------------------------------------------------
-  Project                                                         What it explores        Technologies
-  --------------------------------------------------------------- ----------------------- -----------------------
-  [SmartCart-AI](https://github.com/MasterAditya/smart-cart-ai)   E-commerce product      Python · FastAPI ·
-                                                                  recommendations and     PostgreSQL ·
-                                                                  ranking evaluation      scikit-learn
-
-  [Flokka](https://github.com/MasterAditya/flokka)                Document processing,    FastAPI · React ·
-                                                                  embeddings and semantic ChromaDB · Sentence
-                                                                  question answering      Transformers
-
-  [InsightLens                                                    Document extraction and Python · FastAPI ·
-  Backend](https://github.com/MasterAditya/insightlens-backend)   knowledge-graph         spaCy · Neo4j
-                                                                  workflows               
-
-  [Rural Logistics Intelligence                                   Hinglish incident       Python · PostgreSQL ·
-  System](https://github.com/MasterAditya/rlis-punjab)            processing and          PostGIS · scikit-learn
-                                                                  geospatial intelligence 
-  ---------------------------------------------------------------------------------------------------------------
-
-More implementation details, project workflows and interactive system
-walkthroughs are available in my
-[portfolio](https://github.com/MasterAditya).
-
-## Technical Skills
-
-**Backend:** Python · FastAPI · REST APIs
-
-**Databases:** PostgreSQL · Redis · Neo4j · ChromaDB · PostGIS
-
-**AI / ML:** scikit-learn · TensorFlow · spaCy · NLP · embeddings
-
-**Tools & Frontend:** Git · Docker · Linux · React · JavaScript
-
-## How I Approach Engineering
-
--   **Build for clarity:** keep system boundaries and data flows
-    understandable.
--   **Measure what matters:** use baselines and evaluation rather than
-    relying on assumptions.
--   **Iterate deliberately:** prototype, learn from feedback, then
-    improve the implementation.
--   **Value maintainability:** aim for software that can be understood,
-    tested and extended.
-
-## GitHub Activity
-
-```{=html}
-<p align="center">
-```
-`<img src="https://github-readme-stats.vercel.app/api?username=MasterAditya&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" height="150" />`{=html}
-`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MasterAditya&layout=compact&hide_border=true&theme=transparent" alt="Most-used languages" height="150" />`{=html}
-```{=html}
-</p>
-```
-## Connect
-
--   **GitHub:** [@MasterAditya](https://github.com/MasterAditya)
--   **LinkedIn:** [Aditya
-    Sharma](https://linkedin.com/in/ursadityasharma)
--   **Email:** <aditya.828777@gmail.com>
--   **Resume:** [View
-    resume](https://drive.google.com/file/d/1axGSIGVbCZbtj78pQUXUtli7nii8caux/view?usp=sharing)
-
-------------------------------------------------------------------------
-
-```{=html}
-<p align="center">
-```
-`<sub>`{=html}Thanks for stopping by.`</sub>`{=html}
-```{=html}
-</p>
-```
+  <p><sub>Thanks for stopping by — feel free to explore a project or say hello.</sub></p>
+</div>
